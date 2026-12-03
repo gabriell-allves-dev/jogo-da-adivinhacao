@@ -87,6 +87,14 @@ while True:
         jogo()
 
     elif opcao == 2:
+        caixa()
+        print('FINALIZANDO...')
+        time.sleep(1)
+        print('\nAguarde um pouco...')
+        time.sleep(1.5)
+        print(f'\n{red}FINALIZADO!{green}')
+        caixa()
+        time.sleep(0.5)
         sys.exit()
 
     else:
