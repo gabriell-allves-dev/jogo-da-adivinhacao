@@ -48,7 +48,32 @@ while True:
         time.sleep(0.5)
         print(f'\nPalpite escolhido: {palpite}')
         time.sleep(0.5)
-        print('\nParabéns você acertou!')
+        print('\nPARABÉNS VOCÊ ACERTOU!')
+        caixa()
+        time.sleep(1.5)
+        print()
+
         caixa()
         time.sleep(0.5)
-        break
+        print('[1] - Jogar novamente')
+        time.sleep(0.5)
+        print('[2] - Sair')
+        time.sleep(0.5)
+        caixa()
+        time.sleep(0.5)
+        print()
+
+        caixa()
+        time.sleep(0.5)
+        opcao = int(input('Alternativa: '))
+        time.sleep(0.5)
+        caixa()
+        
+        if opcao == 1:
+            pass
+
+        elif opcao == 2:
+            break
+
+        else:
+            print('Valor inválido!')
