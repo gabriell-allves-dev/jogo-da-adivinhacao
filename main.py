@@ -3,6 +3,7 @@ import time
 import sys
 
 green = '\033[1;32m'
+red = '\033[1;31m'
 print(f'{green}')
 
 def caixa():
@@ -35,7 +36,7 @@ def jogo():
             caixa()
             print('Quase lá')
             time.sleep(0.5)
-            print('\nTente um número maior')
+            print(f'\n{red}Tente um número maior{green}')
             caixa()
             time.sleep(0.5)
 
@@ -43,7 +44,7 @@ def jogo():
             caixa()
             print('Quase lá')
             time.sleep(0.5)
-            print('\nTente um número menor')
+            print(f'\n{red}Tente um número menor{green}')
             caixa()
             time.sleep(0.5)
 
@@ -89,4 +90,4 @@ while True:
         sys.exit()
 
     else:
-        print('Valor inválido!')
+        print(f'{red}Valor inválido!{green}')
