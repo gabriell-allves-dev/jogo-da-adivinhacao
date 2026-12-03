@@ -2,6 +2,9 @@ import random
 import time
 import sys
 
+green = '\033[1;32m'
+print(f'{green}')
+
 def caixa():
     print('='*45)
 
