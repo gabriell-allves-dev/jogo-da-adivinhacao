@@ -39,3 +39,10 @@ Projeto desenvolvido para praticar conceitos básicos de Python, como:
 - Criação e utilização de funções.
 - Formatação de strings com f-strings.
 - Utilização de cores no terminal com códigos `ANSI`.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
